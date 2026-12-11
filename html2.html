@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil da Ebony</title>
+    <!-- Ícone na aba do navegador -->
+    <link rel="icon" type="image/jpeg" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS-mQW6rx8vEsOj2V5CSh0TNfCbVSlWBgKzKkQ1N7sA&s">
+    <style>
+        /* Torna a rolagem suave ao clicar nos links do menu */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Estilo Básico e Limpo */
+        body {
+            background-color: #f4f4f4;
+            color: #333333;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Foto da artista no formato de card retangular */
+        .foto-artista {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            display: block;
+            margin: 0 auto 10px auto;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        .curso-tag {
+            color: #666;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Menu Fixo no Topo ao Rolar a Página */
+        nav {
+            position: sticky;
+            top: 10px;
+            background-color: #ffffff;
+            padding: 12px 0;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            margin: 15px 0 25px 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #3b82f6;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .caixa {
+            background-color: #ffffff;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .caixa h3 {
+            color: #1e3a8a;
+            margin-top: 0;
+            font-size: 18px;
+        }
+
+        ul {
+            margin: 5px 0 0 20px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Álbuns Lado a Lado */
+        .albuns-flex {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .album-item {
+            text-align: center;
+        }
+
+        .album-item img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .album-item p {
+            font-size: 14px;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .botao-rede {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 13px;
+            margin-top: 5px;
+            margin-right: 5px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="topo">
+        <!-- Foto preta da Ebony no perfil -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJwHYS5_InWY0I60rrFhC8hC6QxaEOnXJcDazEy667fQ&s=10" alt="Foto da Ebony" class="foto-artista">
+        <div class="curso-tag">2026 - HTML-CSS | Curso de Informática</div>
+        <h1>Ebony - Artista</h1>
+        <p>Cantora, compositora e destaque do Rap e Trap nacional.</p>
+    </header>
+
+    <!-- Menu fixo para acompanhar a navegação -->
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#albuns">Álbuns</a>
+    </nav>
+
+    <main>
+        <!-- Seção 1: Perfil -->
+        <section id="sobre" class="caixa">
+            <h3>Perfil da Artista</h3>
+            <p>Ebony é uma cantora, compositora e artista de rap e trap brasileiro, conhecida por suas letras fortes, autenticidade e destaque na cena musical urbana atual.</p>
+        </section>
+
+        <section class="caixa">
+            <h3>Carreira e Estilo</h3>
+            <ul>
+                <li>Rap Nacional</li>
+                <li>Trap</li>
+                <li>Composições autênticas</li>
+            </ul>
+        </section>
+
+        <section class="caixa">
+            <h3>Redes Sociais</h3>
+            <!-- Instagram com o arroba @baddiebony -->
+            <a href="https://www.instagram.com/baddiebony" target="_blank" class="botao-rede" style="background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);">@baddiebony</a>
+            <!-- Link direto para a conta oficial da Ebony no Spotify -->
+            <a  href="https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb" target="_blank" class="botao-rede" style="background-color: #38a852; color: #ffffff;">Spotify
+            </a>
+        </section>
+
+        <!-- Seção 2: Trajetória -->
+        <section id="trajetoria" class="caixa">
+            <h3>Trajetória Artística</h3>
+            <p><strong>Início:</strong> Começou escrevendo suas próprias letras e lançando trabalhos de forma independente na internet.</p>
+            <p style="margin-top: 8px;"><strong>Ascensão:</strong> Ganhou forte destaque na cena urbana nacional com projetos que debatem vivências e empoderamento.</p>
+            <p style="margin-top: 8px;"><strong>Consagração:</strong> Hoje é referência de peso no rap e trap brasileiro, lotando shows e acumulando milhões de reproduções.</p>
+        </section>
+
+        <!-- Seção 3: Álbuns -->
+        <section id="albuns" class="caixa">
+            <h3>Principais Álbuns e Músicas</h3>
+            
+            <div class="albuns-flex">
+                <div class="album-item">
+                    <!-- Álbum KM2 com a foto branca da árvore -->
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS-mQW6rx8vEsOj2V5CSh0TNfCbVSlWBgKzKkQ1N7sA&s" alt="Álbum KM2">
+                    <p>KM2 (Álbum)</p>
+                </div>
+
+                <div class="album-item">
+                    <!-- Álbum Terapia com a foto amarela -->
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzFzkQKgY2Kro_lhF-YB2sQC7B-soogUGkM7BmQEQDQQ&s=10" alt="Álbum Terapia">
+                    <p>Terapia (Álbum)</p>
+                </div>
+            </div>
+
+            <p style="margin-top: 15px; margin-bottom: 5px;"><strong>Músicas Principais:</strong></p>
+            <ul>
+                <li>Esfera</li>
+                <li>Pirataria</li>
+                <li>Falsas Promessas</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 - HTML-CSS | Curso de Informática</p>
+    </footer>
+
+</body>
+</html>
